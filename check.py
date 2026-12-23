@@ -1,4 +1,7 @@
-"""Checks that play.cfg undoes every key and setting that prac.cfg and demo.cfg change."""
+"""Checks that play.cfg undoes every key and setting that prac.cfg and demo.cfg change.
+
+It checks that each one is there. It does not check the values against the game.
+"""
 import re
 from pathlib import Path
 
