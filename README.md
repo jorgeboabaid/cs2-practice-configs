@@ -1,5 +1,7 @@
 # CS2 practice configs
 
+[![Tests](https://github.com/jorgeboabaid/cs2-practice-configs/actions/workflows/test.yml/badge.svg)](https://github.com/jorgeboabaid/cs2-practice-configs/actions/workflows/test.yml)
+
 Three config files for Counter-Strike 2: one for practising grenades, one for watching demos and one that puts the game back to normal.
 
 Most practice configs leave their keys active after you finish. Then you press P in a real match and nothing good happens. Here, `play.cfg` clears every key the other two use and sets their settings back to normal match values.
